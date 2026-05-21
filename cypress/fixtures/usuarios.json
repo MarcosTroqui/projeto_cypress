@@ -1,0 +1,12 @@
+{
+  "clienteValido": {
+    "firstName": "Ana",
+    "lastName": "Silva",
+    "postalCode": "01310-100"
+  },
+  "clienteIncompleto": {
+    "firstName": "Carlos",
+    "lastName": "",
+    "postalCode": "02202-020"
+  }
+}

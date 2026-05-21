@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="0.158" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-05-18T21:53:31" tests="1" file="cypress\e2e\carrinho.cy.js" time="0.156" failures="1">
+    <testcase name="An uncaught error was detected outside of a test" time="0.000" classname="An uncaught error was detected outside of a test">
+      <failure message="The following error originated from your test code, not from Cypress.
+
+  &gt; Cannot call `cy.screenshot()` outside a running test.
+
+This usually happens when you accidentally write commands outside an `it(...)` test.
+
+If that is the case, just move these commands inside an `it(...)` test.
+
+Check your test file for errors.
+
+When Cypress detects uncaught errors originating from your test code it will automatically fail the current test.
+
+Cypress could not associate this error to any specific test.
+
+We dynamically generated a new test to display this failure.
+
+https://on.cypress.io/cannot-execute-commands-outside-test" type="CypressError"><![CDATA[CypressError: The following error originated from your test code, not from Cypress.
+
+  > Cannot call `cy.screenshot()` outside a running test.
+
+This usually happens when you accidentally write commands outside an `it(...)` test.
+
+If that is the case, just move these commands inside an `it(...)` test.
+
+Check your test file for errors.
+
+When Cypress detects uncaught errors originating from your test code it will automatically fail the current test.
+
+Cypress could not associate this error to any specific test.
+
+We dynamically generated a new test to display this failure.
+
+https://on.cypress.io/cannot-execute-commands-outside-test
+    at ensureRunnable (http://localhost:59119/__cypress/runner/cypress_runner.js:146019:58)
+    at cy.<computed> [as screenshot] (http://localhost:59119/__cypress/runner/cypress_runner.js:146514:7)
+    at Suite.eval (webpack://novo-projeto/./cypress/e2e/carrinho.cy.js:25:5)
+    at Object.create (http://localhost:59119/__cypress/runner/cypress_runner.js:170025:19)
+    at context.describe.context.context (http://localhost:59119/__cypress/runner/cypress_runner.js:169712:27)
+    at createRunnable (http://localhost:59119/__cypress/runner/cypress_runner.js:153709:31)
+    at <unknown> (http://localhost:59119/__cypress/runner/cypress_runner.js:153770:14)
+    at eval (webpack://novo-projeto/./cypress/e2e/carrinho.cy.js:1:0)
+    at eval (http://localhost:59119/__cypress/tests?p=cypress\e2e\carrinho.cy.js:26:12)
+    at eval (<anonymous>)
+    at <unknown> (http://localhost:59119/__cypress/runner/cypress_runner.js:114163:23)
+    at tryCatcher (http://localhost:59119/__cypress/runner/cypress_runner.js:1777:23)
+    at Object.gotValue (http://localhost:59119/__cypress/runner/cypress_runner.js:6446:18)
+    at Object.gotAccum (http://localhost:59119/__cypress/runner/cypress_runner.js:6435:25)
+    at Object.tryCatcher (http://localhost:59119/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise._settlePromiseFromHandler (http://localhost:59119/__cypress/runner/cypress_runner.js:1489:31)
+    at Promise._settlePromise (http://localhost:59119/__cypress/runner/cypress_runner.js:1546:18)
+    at Promise._settlePromise0 (http://localhost:59119/__cypress/runner/cypress_runner.js:1591:10)
+    at Promise._settlePromises (http://localhost:59119/__cypress/runner/cypress_runner.js:1671:18)
+    at _drainQueueStep (http://localhost:59119/__cypress/runner/cypress_runner.js:2377:12)
+    at _drainQueue (http://localhost:59119/__cypress/runner/cypress_runner.js:2370:9)
+    at Async._drainQueues (http://localhost:59119/__cypress/runner/cypress_runner.js:2386:5)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>
